@@ -44,3 +44,5 @@ npm run dev       # http://localhost:5173
 
 ## Ideas to extend
 Razorpay/Stripe payments · email/SMS tickets (Nodemailer) · PDF boarding pass · baggage & meals add-ons · round-trip search · loyalty points.
+
+# Airways
